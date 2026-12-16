@@ -24,7 +24,7 @@
 
 ## 🔥 My GitHub Streak
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=YOUR-USERNAME&theme=tokyonight" alt="GitHub streak" />
+  <img src="https://streak-stats.demolab.com?user=Harshit Badugu&theme=tokyonight" alt="GitHub streak" />
 </p>
 
 ## 🤝 Connect With Me
