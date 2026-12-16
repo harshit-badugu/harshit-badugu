@@ -1,28 +1,38 @@
-Hi, I'm Harshit Badugu 👋
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=Hi,%20I'm%20YOUR%20NAME&fontSize=45&fontColor=ffffff" width="100%" />
+</p>
 
-B.Tech CSE Student|
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&center=true&vCenter=true&width=600&lines=B.Tech+CSE+Student+(2nd+Year);Aspiring+Software+Developer;Building+Real-World+Solutions" alt="Typing intro" />
+</p>
 
-Welcome to my GitHub profile! I'm a second-year Computer Science student passionate about programming, web development and solving real-world problems.
+## 🚀 About Me
+- 🎓 2nd year B.Tech CSE student
+- 💻 Interested in programming and web development
+- 🌱 Learning and improving every day
+- 🎯 Aiming to solve real-world problems
 
-🚀 About Me
-- 🎓 Currently pursuing B.Tech in CSE (2nd year)
-- 💻 Interested in software and web development
-- 🌱 Learning new technologies and improving my coding skills
-- 🎯 Focused on building practical projects and gaining experience
+## 🛠️ Tech Stack
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,c,html,css,js" alt="Python, C, HTML, CSS, JavaScript" />
+</p>
 
-🛠️ Technical Skills
-- Languages: Python, C, JavaScript
-- Web Development: HTML, CSS, JavaScript
+## 📁 Featured Project
+| Project | About |
+|---|---|
+| 🌍 **[AtmoView](https://github.com/YOUR-USERNAME/YOUR-REPO)** | A project built to apply my coding skills to a practical idea |
 
-📁 My Projects
-- **AtmoView**
+## 🔥 My GitHub Streak
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=YOUR-USERNAME&theme=tokyonight" alt="GitHub streak" />
+</p>
 
-📈 My Goals
-- Build solutions for real-world problems
-- Improve problem-solving skills
-- Learn modern development technologies
-- Become a skilled software developer🤝 Connect With Me
-- GitHub: [@harshit-badugu](https://github.com/harshit-badugu)
+## 🤝 Connect With Me
+<p align="center">
+  <a href="YOUR-LINKEDIN-URL"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
+  <a href="mailto:YOUR-EMAIL"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
 
+<p align="center">⭐ Thanks for visiting my profile!</p>
 
-⭐ Thanks for visiting my profile!
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" width="100%" />
