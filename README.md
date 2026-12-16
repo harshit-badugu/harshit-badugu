@@ -1,16 +1,28 @@
-## Hi there 👋
+Hi, I'm Harshit Badugu 👋
 
-<!--
-**harshit-badugu/harshit-badugu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+B.Tech CSE Student|
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile! I'm a second-year Computer Science student passionate about programming, web development and solving real-world problems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🚀 About Me
+- 🎓 Currently pursuing B.Tech in CSE (2nd year)
+- 💻 Interested in software and web development
+- 🌱 Learning new technologies and improving my coding skills
+- 🎯 Focused on building practical projects and gaining experience
+
+🛠️ Technical Skills
+- Languages: Python, C, JavaScript
+- Web Development: HTML, CSS, JavaScript
+
+📁 My Projects
+- **AtmoView**
+
+📈 My Goals
+- Build solutions for real-world problems
+- Improve problem-solving skills
+- Learn modern development technologies
+- Become a skilled software developer🤝 Connect With Me
+- GitHub: [@harshit-badugu](https://github.com/harshit-badugu)
+
+
+⭐ Thanks for visiting my profile!
