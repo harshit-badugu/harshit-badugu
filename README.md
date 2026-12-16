@@ -1,30 +1,38 @@
-<h1 align="center">Harshit Badugu</h1>
-<p align="center"><b>Computer Science Undergraduate |</b></p>
 <p align="center">
-  <a href="www.linkedin.com/in/harshitbadugu">LinkedIn</a> •
-  <a href="mailto:harshitbadugu@gmail.com">Email</a>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=Hi,%20I'm%20Harshit%20Badugu&fontSize=45&fontColor=ffffff" width="100%" />
 </p>
 
----
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&center=true&vCenter=true&width=600&lines=B.Tech+CSE+Student+(2nd+Year);Aspiring+Software+Developer;Building+Real-World+Solutions" alt="Typing intro" />
+</p>
 
-## Profile
-I am a second-year B.Tech student in Computer Science and Engineering with an interest in software and web development. My aim is to build reliable, user-friendly solutions to real-world problems.
+## 🚀 About Me
+- 🎓 2nd year B.Tech CSE student
+- 💻 Interested in programming and web development
+- 🌱 Learning and improving every day
+- 🎯 Aiming to solve real-world problems
 
-## Technical Skills
-| Area | Technologies |
+## 🛠️ Tech Stack
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,c,html,css,js" alt="Python, C, HTML, CSS, JavaScript" />
+</p>
+
+## 📁 Featured Project
+| Project | About |
 |---|---|
-| Programming | Python, C, JavaScript |
-| Web Development | HTML, CSS, JavaScript |
+| 🌍 **[AtmoView](https://github.com/harshit-badugu/SCA_ATMOVIEW1)** | A project built to apply my coding skills to a practical idea |
 
-## Featured Project
-### [AtmoView](https://github.com/YOUR-USERNAME/YOUR-REPO)
-- **Overview:** ONE LINE ON WHAT IT DOES
-- **Tech used:** TECHNOLOGIES USED
-- **Key feature:** YOUR BEST FEATURE
+## 🔥 My GitHub Streak
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=harshit-badugu&theme=tokyonight" alt="GitHub streak" />
+</p>
 
-## Current Focus
-- Strengthening programming and problem-solving fundamentals
-- Building practical, well-documented projects
+## 🤝 Connect With Me
+<p align="center">
+  <a href="www.linkedin.com/in/harshitbadugu"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
+  <a href="mailto:harshitbadugu@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
 
-## Open To
-Internships, collaborations and learning opportunities.
+<p align="center">⭐ Thanks for visiting my profile!</p>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" width="100%" />
